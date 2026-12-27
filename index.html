@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPU Tycoon: a PC hardware simulator for Mac and Windows</title>
+<meta name="description" content="Design graphics cards and processors, put a whole PC together by hand, start a small computer and use its desktop. Free, for Mac and Windows.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#08080a">
+<meta name="color-scheme" content="dark">
+
+<!-- The card that Discord shows. The addresses there have to be whole ones. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GPU Tycoon">
+<meta property="og:title" content="GPU Tycoon">
+<meta property="og:description" content="Design graphics cards and processors, put a whole PC together by hand, start a small computer and use its desktop. Free, for Mac and Windows.">
+<meta property="og:url" content="https://nexor27.github.io/gpu-tycoon/">
+<meta property="og:image" content="https://nexor27.github.io/gpu-tycoon/media/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GPU Tycoon, with a monitor that shows the desktop of a small computer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GPU Tycoon">
+<meta name="twitter:description" content="Design graphics cards and processors, put a whole PC together by hand, start a small computer and use its desktop.">
+<meta name="twitter:image" content="https://nexor27.github.io/gpu-tycoon/media/og.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<canvas id="board" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="bar">
+  <a class="brand" href="#download">GPU Tycoon</a>
+  <nav aria-label="On this page">
+    <a href="#gameplay">Gameplay</a>
+    <a href="#design">Design</a>
+    <a href="#pc">Build a PC</a>
+    <a href="#mini">Small computers</a>
+    <a href="#start">First start</a>
+  </nav>
+  <a class="btn go" href="#download">Download</a>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="download" aria-labelledby="name">
+    <div class="intro" data-quiet>
+      <h1 id="name">GPU Tycoon</h1>
+      <p class="lead">A PC hardware simulator: design the chips and cards, put the computer together by hand, switch it on and use it.</p>
+
+      <!-- The two files. These are the only places where their addresses stand. -->
+      <div class="get">
+        <div class="get-one mac">
+          <a class="btn" id="get-mac" href="https://github.com/nexor27/gpu-tycoon/releases/download/v0.7.1/GPU-Tycoon-0.7.1-Mac.zip" aria-describedby="about-mac"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.8 8 10.3l3.5-3.5M3 13.5h10"/></svg>Download for Mac</a>
+          <p id="about-mac">Version 0.7.1, 135 MB</p>
+        </div>
+        <div class="get-one windows">
+          <a class="btn" id="get-windows" href="https://github.com/nexor27/gpu-tycoon/releases/download/v0.7.1/GPU-Tycoon-0.7.1-Windows.zip" aria-describedby="about-windows"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 6.8 8 10.3l3.5-3.5M3 13.5h10"/></svg>Download for Windows</a>
+          <p id="about-windows">Version 0.7.1, 113 MB</p>
+        </div>
+      </div>
+      <p class="phone">The game needs a computer. Open this page on a Mac or a Windows PC to play.</p>
+    </div>
+
+    <div class="monitor" id="monitor" data-lamp="1.5 0.72 0.27">
+      <div class="glass">
+        <video id="hero-film" muted loop autoplay playsinline disablepictureinpicture preload="metadata" poster="media/hero.jpg" width="1600" height="900" aria-label="The game running, without sound">
+          <source src="media/hero.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)">
+          <source src="media/hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="chin"><button id="power" type="button" aria-label="Monitor power" aria-pressed="true" hidden><i></i></button></div>
+      <div class="stand" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="film" id="gameplay" aria-labelledby="h-film">
+    <div class="head" data-quiet>
+      <h2 id="h-film">Gameplay</h2>
+      <p>Recorded in the game itself.</p>
+    </div>
+    <div class="mat" data-lamp="0.55 0.46 0.36">
+      <video id="film" controls playsinline preload="metadata" poster="media/poster.jpg" width="1920" height="1080" aria-label="Gameplay film">
+        <source src="media/gameplay.mp4" type="video/mp4">
+        <a href="media/gameplay.mp4">Open the gameplay film</a>
+      </video>
+      <button id="play" type="button" aria-label="Play the gameplay film" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg></button>
+    </div>
+  </section>
+
+  <section class="design" id="design" aria-labelledby="h-design">
+    <figure class="shot">
+      <img src="media/still-gpu.jpg" srcset="media/still-gpu-800.jpg 800w, media/still-gpu.jpg 1600w" sizes="(min-width: 1000px) 62vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="A graphics card taken apart: frame, fans, copper heat pipes and board float next to each other">
+    </figure>
+    <div class="panel">
+      <h2 id="h-design">Design your own hardware</h2>
+      <p>Make a graphics card from the chip to the last screw: cores, memory, board, power stages, cooler, up to six fans and the lights. The game measures everything and says in millimetres what does not fit.</p>
+      <dl>
+        <div><dt>Processors</dt><dd>Up to four kinds of cores, chiplets, the lid and the socket. Zoom in until you see transistors.</dd></div>
+        <div><dt>Memory</dt><dd>Sticks, chips and stacks, from DDR4 to HBM4.</dd></div>
+        <div><dt>Motherboards</dt><dd>From server boards to one the size of a bank card.</dd></div>
+        <div><dt>Architectures</dt><dd>Lay out caches, buses and cores, then turn the plan into a chip.</dd></div>
+      </dl>
+      <p class="note">Realism mode stops you when something can not exist. Sandbox mode lets you build it anyway.</p>
+    </div>
+  </section>
+
+  <section class="build" id="pc" aria-labelledby="h-build">
+    <div class="head" data-quiet>
+      <h2 id="h-build">Build a PC by hand</h2>
+      <p>There is no install button. You lift the lever, turn the processor until the triangles match, and push the memory until it clicks.</p>
+    </div>
+    <figure class="shot wide">
+      <img src="media/still-pc.jpg" srcset="media/still-pc-800.jpg 800w, media/still-pc.jpg 1600w" sizes="(min-width: 1500px) 1400px, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="A finished computer on the bench: blue water cooling, graphics card, power supply with cables, and a monitor that shows Linux">
+    </figure>
+    <div class="panel route">
+      <ol>
+        <li><b>Socket</b> Open it, drop the processor in, close it.</li>
+        <li><b>SSD</b> Slide it in at an angle, then one screw.</li>
+        <li><b>Memory</b> Open the latches, press both ends.</li>
+        <li><b>Paste</b> Five kinds, straight from the syringe.</li>
+        <li><b>Cooler</b> Air, ready-made water or your own water loop.</li>
+        <li><b>Graphics card</b> Peel off the film, push it into the slot.</li>
+        <li><b>Power supply</b> Every cable goes where it has to go.</li>
+        <li><b>Monitor</b> One HDMI cable and the power button.</li>
+        <li><b>First start</b> Watch the check lights and the watts.</li>
+      </ol>
+    </div>
+    <div class="pair">
+      <figure class="shot" data-lamp="0.30 0.42 1.25">
+        <img src="media/still-bios.jpg" srcset="media/still-bios-800.jpg 800w, media/still-bios.jpg 1600w" sizes="(min-width: 1000px) 58vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="The BIOS menu, yellow text on blue">
+      </figure>
+      <div class="panel">
+        <h3>Then the BIOS</h3>
+        <p>Press DEL while it starts. Set the fans, the boot order, the clock or a password, overclock the memory, and see what happens.</p>
+        <h3>Then Linux</h3>
+        <p>Take a USB stick from the stand, plug it in and install the system. It is a practice system inside the game: the commands work like real ones and your own files stay untouched. Run <kbd>corebench</kbd> to get the score of your processor and <kbd>burn</kbd> to find out if your cooler is good enough.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mini" id="mini" aria-labelledby="h-mini">
+    <div class="head" data-quiet>
+      <h2 id="h-mini">New: small computers</h2>
+      <p>Pick one of seven Raspberry Pi boards or a board you designed yourself. Put it in a case, plug it in, and work on its desktop with your own mouse and keyboard.</p>
+    </div>
+    <figure class="shot wide" data-lamp="1.35 0.62 0.22">
+      <img src="media/still-desktop.jpg" srcset="media/still-desktop-800.jpg 800w, media/still-desktop.jpg 1600w" sizes="(min-width: 1500px) 1400px, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="The desktop of the small computer with its files, a calculator and a Python program that has just run">
+      <figcaption>The desktop is part of the game. Windows, files, settings and a terminal all work. There is no internet in it.</figcaption>
+    </figure>
+    <div class="tiles">
+      <figure class="shot">
+        <img src="media/still-boards.jpg" srcset="media/still-boards-800.jpg 800w, media/still-boards.jpg 1600w" sizes="(min-width: 700px) 50vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="Choosing a board: a Raspberry Pi 5 on the bench, next to it the speed of all seven boards">
+        <figcaption>From a slow board of 2014 to the fast one of 2023. You feel the difference.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="media/still-case.jpg" srcset="media/still-case-800.jpg 800w, media/still-case.jpg 1600w" sizes="(min-width: 700px) 50vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="A board in the lower half of a red case, with a cooler and a small fan on top">
+        <figcaption>Four cases and five ways to cool the board.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="media/still-plugs.jpg" srcset="media/still-plugs-800.jpg 800w, media/still-plugs.jpg 1600w" sizes="(min-width: 700px) 50vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="The closed case with the white power plug and the black monitor adapter in place">
+        <figcaption>Monitor cable, adapter, power plug, switch: all by hand.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="media/still-terminal.jpg" srcset="media/still-terminal-800.jpg 800w, media/still-terminal.jpg 1600w" sizes="(min-width: 700px) 50vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="A terminal that draws the board and names its pins">
+        <figcaption>Type commands or write small Python programs.</figcaption>
+      </figure>
+    </div>
+    <div class="panel race">
+      <div class="race-head">
+        <div>
+          <h3>Which one starts first?</h3>
+          <p>From power to desktop, about as long as in life. In the game the long waits run faster after 24 seconds.</p>
+        </div>
+        <button class="btn" id="race-go" type="button" hidden>Switch all seven on</button>
+      </div>
+      <ul id="race">
+        <li data-s="20" style="--l:.0667"><b>Raspberry Pi 5</b><i></i><span class="time">20 s</span></li>
+        <li data-s="35" style="--l:.1167"><b>Raspberry Pi 4 B</b><i></i><span class="time">35 s</span></li>
+        <li data-s="50" style="--l:.1667"><b>Raspberry Pi 3 B+</b><i></i><span class="time">50 s</span></li>
+        <li data-s="60" style="--l:.2"><b>Raspberry Pi Zero 2 W</b><i></i><span class="time">1 min</span></li>
+        <li data-s="80" style="--l:.2667"><b>Raspberry Pi 2 B</b><i></i><span class="time">1 min 20 s</span></li>
+        <li data-s="220" style="--l:.7333"><b>Raspberry Pi Zero W</b><i></i><span class="time">3 min 40 s</span></li>
+        <li data-s="300" style="--l:1"><b>Raspberry Pi 1 B+</b><i></i><span class="time">5 min</span></li>
+      </ul>
+      <p id="race-say" class="sr" role="status"></p>
+    </div>
+  </section>
+
+  <section class="start" id="start" aria-labelledby="h-start">
+    <div class="head" data-quiet>
+      <h2 id="h-start">First start</h2>
+      <p>The game is made by one person and not signed by a company, so Mac and Windows ask you once if you trust it.</p>
+    </div>
+    <div class="two">
+      <div class="panel for-mac">
+        <h3>On a Mac</h3>
+        <ol>
+          <li>Unzip the file and drag GPU Tycoon into Applications.</li>
+          <li>Open it. The Mac says that it can not check the developer. Click <b>Done</b>.</li>
+          <li>Go to <b>System Settings</b>, <b>Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>.</li>
+        </ol>
+        <p class="note">You do this once for each new version.</p>
+        <a class="btn" href="#download" data-same="get-mac">Download for Mac</a>
+      </div>
+      <div class="panel for-windows">
+        <h3>On Windows</h3>
+        <ol>
+          <li>Right click the zip and choose <b>Extract All</b>.</li>
+          <li>Open the new folder and start <b>GPU Tycoon.exe</b>.</li>
+          <li>If it says &ldquo;Windows protected your PC&rdquo;, click <b>More info</b>, then <b>Run anyway</b>.</li>
+        </ol>
+        <p class="note">Start it from the new folder, not from inside the zip.</p>
+        <a class="btn" href="#download" data-same="get-windows">Download for Windows</a>
+      </div>
+    </div>
+    <div class="panel needs">
+      <div>
+        <h3>What it needs</h3>
+        <p>A Mac with Apple silicon or Intel. Or a PC with 64-bit Windows 10 or 11 and a recent graphics driver.</p>
+        <p>The Windows version was built on a Mac and is new. If something breaks, tell me.</p>
+      </div>
+      <div>
+        <h3>Eight languages</h3>
+        <p>English, Ukrainian, Russian, Spanish, French, German, Italian and Polish.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="panel">
+    <p>GPU Tycoon is free and made by a fan. It is not connected with NVIDIA, AMD, Intel, Apple, Raspberry Pi or any other company. Their names appear only as the names of models.</p>
+    <p>Made with Godot Engine. Fonts: Inter, Nunito Sans and Liberation Mono, under the <a href="fonts/Inter-LICENSE.txt">SIL Open Font License</a>.</p>
+    <p class="hint">The board behind this page is live. Click an empty place on it to lay new traces.</p>
+  </div>
+</footer>
+</body>
+</html>

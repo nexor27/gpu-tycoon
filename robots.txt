@@ -1,0 +1,13 @@
+# This page is for friends. Search engines, please stay away.
+# (The robots line inside index.html says the same.)
+
+# These only draw the small preview card when somebody shares the link.
+User-agent: Discordbot
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: TelegramBot
+User-agent: WhatsApp
+Disallow:
+
+User-agent: *
+Disallow: /
