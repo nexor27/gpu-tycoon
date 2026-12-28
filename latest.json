@@ -1,0 +1,23 @@
+{
+ "version": "0.8.0",
+ "notes": {
+  "en": "• The game now offers updates by itself\n• Live wallpapers for the Raspberry Pi: a knight in a golden field and a knight by a castle campfire\n• Your own pictures and GIFs as wallpaper\n• The music goes softly while you work at a computer screen",
+  "ru": "• Игра теперь сама предлагает обновиться\n• Живые обои для Raspberry Pi: рыцарь в золотом поле и рыцарь у костра возле замка\n• Свои картинки и GIF на обои\n• Музыка плавно затихает, пока вы работаете за экраном компьютера",
+  "uk": "• Гра тепер сама пропонує оновитися\n• Живі шпалери для Raspberry Pi: лицар у золотому полі та лицар біля багаття під замком\n• Свої картинки й GIF на шпалери\n• Музика плавно стихає, поки Ви працюєте за екраном комп’ютера",
+  "es": "• El juego ofrece ahora las actualizaciones por sí solo\n• Fondos animados para la Raspberry Pi: un caballero en un campo dorado y otro junto a una hoguera ante un castillo\n• Tus propias imágenes y GIF como fondo\n• La música baja suavemente mientras trabajas en la pantalla de un PC",
+  "fr": "• Le jeu propose maintenant lui-même les mises à jour\n• Fonds animés pour la Raspberry Pi : un chevalier dans un champ doré et un autre près d’un feu de camp devant un château\n• Vos propres images et GIF en fond d’écran\n• La musique s’efface en douceur pendant que vous travaillez à l’écran",
+  "de": "• Das Spiel bietet Updates jetzt selbst an\n• Lebendige Hintergründe für den Raspberry Pi: ein Ritter im goldenen Feld und einer am Lagerfeuer vor einer Burg\n• Eigene Bilder und GIFs als Hintergrund\n• Die Musik wird sanft leise, während man am Bildschirm arbeitet",
+  "it": "• Il gioco ora propone da solo gli aggiornamenti\n• Sfondi animati per la Raspberry Pi: un cavaliere in un campo dorato e uno accanto a un falò davanti a un castello\n• Le tue immagini e GIF come sfondo\n• La musica si abbassa dolcemente mentre lavori allo schermo",
+  "pl": "• Gra sama proponuje teraz aktualizacje\n• Żywe tapety dla Raspberry Pi: rycerz na złotym polu i rycerz przy ognisku pod zamkiem\n• Własne obrazy i GIF-y jako tapeta\n• Muzyka łagodnie cichnie, gdy pracujesz przy ekranie komputera"
+ },
+ "mac": {
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.0/GPU-Tycoon-0.8.0-Mac.zip",
+  "size": 138690042,
+  "sha256": "0a52fb8dce7635a055875e1ce4a89b14931d13097887271ec97473500040a32d"
+ },
+ "windows": {
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.0/GPU-Tycoon-0.8.0-Windows.zip",
+  "size": 116208754,
+  "sha256": "45a6b3f74aac5228acec33577b4ee086eee2eb1038fb460a3909f74f82edcabf"
+ }
+}
