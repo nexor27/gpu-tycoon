@@ -1,22 +1,23 @@
 {
- "version": "0.8.1",
+ "version": "0.8.2",
  "notes": {
-  "en": "• Stickers and warnings on the parts now speak your language\n• Names under the pointer are translated everywhere: dies, transistors, chips\n• Better Ukrainian and more exact technical terms\n• Seven languages: Russian has left the game",
-  "uk": "• Наклейки й попередження на деталях тепер Вашою мовою\n• Назви під вказівником перекладено всюди: кристали, транзистори, мікросхеми\n• Краща українська й точніші технічні терміни\n• Сім мов: російську з гри прибрано",
-  "es": "• Las pegatinas y los avisos de las piezas hablan ahora tu idioma\n• Los nombres bajo el puntero están traducidos en todas partes: dies, transistores, chips\n• Términos técnicos más exactos\n• Siete idiomas: el ruso ya no está en el juego",
-  "fr": "• Les autocollants et avertissements des pièces parlent maintenant votre langue\n• Les noms sous le pointeur sont traduits partout : dies, transistors, puces\n• Des termes techniques plus exacts\n• Sept langues : le russe a quitté le jeu",
-  "de": "• Aufkleber und Warnhinweise auf den Teilen sprechen jetzt Ihre Sprache\n• Namen unter dem Mauszeiger sind überall übersetzt: Dies, Transistoren, Chips\n• Genauere Fachbegriffe\n• Sieben Sprachen: Russisch ist nicht mehr im Spiel",
-  "it": "• Gli adesivi e gli avvisi sui pezzi parlano ora la tua lingua\n• I nomi sotto il puntatore sono tradotti ovunque: die, transistor, chip\n• Termini tecnici più precisi\n• Sette lingue: il russo non è più nel gioco",
-  "pl": "• Naklejki i ostrzeżenia na częściach są teraz w twoim języku\n• Nazwy pod wskaźnikiem przetłumaczono wszędzie: die, tranzystory, układy\n• Dokładniejsze terminy techniczne\n• Siedem języków: rosyjski zniknął z gry"
+  "en": "• Russian is back, and this time complete\n• Stickers, warnings and names of parts speak the language you choose, in all eight languages",
+  "ru": "• Русский вернулся, и теперь он полный\n• Наклейки, предупреждения и названия деталей говорят на выбранном языке, и так на всех восьми",
+  "uk": "• Російська повернулася, тепер повністю\n• Наклейки, попередження й назви деталей говорять вибраною мовою, і так усіма вісьмома",
+  "es": "• El ruso ha vuelto, y esta vez completo\n• Pegatinas, avisos y nombres de las piezas hablan el idioma elegido, en los ocho idiomas",
+  "fr": "• Le russe est de retour, complet cette fois\n• Autocollants, avertissements et noms des pièces parlent la langue choisie, dans les huit langues",
+  "de": "• Russisch ist zurück, diesmal vollständig\n• Aufkleber, Warnhinweise und Namen der Teile sprechen die gewählte Sprache, in allen acht Sprachen",
+  "it": "• Il russo è tornato, questa volta completo\n• Adesivi, avvisi e nomi dei pezzi parlano la lingua scelta, in tutte e otto le lingue",
+  "pl": "• Rosyjski wrócił, tym razem w całości\n• Naklejki, ostrzeżenia i nazwy części są w wybranym języku, we wszystkich ośmiu językach"
  },
  "mac": {
-  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.1/GPU-Tycoon-0.8.1-Mac.zip",
-  "size": 137949651,
-  "sha256": "2573b9940aeaaebe582d9f5598ba5dc84cd322ef9e3c8b7ad06cdcfd14c90caa"
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.2/GPU-Tycoon-0.8.2-Mac.zip",
+  "size": 138408863,
+  "sha256": "dc00ae512291b4fc563601f0e32e9ea769b8711e88936511ea1149c2dde8173e"
  },
  "windows": {
-  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.1/GPU-Tycoon-0.8.1-Windows.zip",
-  "size": 115478798,
-  "sha256": "3066403df25d71b7c64c53502ff089ad96e6bc27856223eb3b9b60770fbf5f83"
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.2/GPU-Tycoon-0.8.2-Windows.zip",
+  "size": 115933904,
+  "sha256": "efa94e117440ea806925e0c87797cc032fa1e760a565c0139680b8e270d3756f"
  }
 }
