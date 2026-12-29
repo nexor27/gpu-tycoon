@@ -1,23 +1,22 @@
 {
- "version": "0.8.0",
+ "version": "0.8.1",
  "notes": {
-  "en": "• The game now offers updates by itself\n• Live wallpapers for the Raspberry Pi: a knight in a golden field and a knight by a castle campfire\n• Your own pictures and GIFs as wallpaper\n• The music goes softly while you work at a computer screen",
-  "ru": "• Игра теперь сама предлагает обновиться\n• Живые обои для Raspberry Pi: рыцарь в золотом поле и рыцарь у костра возле замка\n• Свои картинки и GIF на обои\n• Музыка плавно затихает, пока вы работаете за экраном компьютера",
-  "uk": "• Гра тепер сама пропонує оновитися\n• Живі шпалери для Raspberry Pi: лицар у золотому полі та лицар біля багаття під замком\n• Свої картинки й GIF на шпалери\n• Музика плавно стихає, поки Ви працюєте за екраном комп’ютера",
-  "es": "• El juego ofrece ahora las actualizaciones por sí solo\n• Fondos animados para la Raspberry Pi: un caballero en un campo dorado y otro junto a una hoguera ante un castillo\n• Tus propias imágenes y GIF como fondo\n• La música baja suavemente mientras trabajas en la pantalla de un PC",
-  "fr": "• Le jeu propose maintenant lui-même les mises à jour\n• Fonds animés pour la Raspberry Pi : un chevalier dans un champ doré et un autre près d’un feu de camp devant un château\n• Vos propres images et GIF en fond d’écran\n• La musique s’efface en douceur pendant que vous travaillez à l’écran",
-  "de": "• Das Spiel bietet Updates jetzt selbst an\n• Lebendige Hintergründe für den Raspberry Pi: ein Ritter im goldenen Feld und einer am Lagerfeuer vor einer Burg\n• Eigene Bilder und GIFs als Hintergrund\n• Die Musik wird sanft leise, während man am Bildschirm arbeitet",
-  "it": "• Il gioco ora propone da solo gli aggiornamenti\n• Sfondi animati per la Raspberry Pi: un cavaliere in un campo dorato e uno accanto a un falò davanti a un castello\n• Le tue immagini e GIF come sfondo\n• La musica si abbassa dolcemente mentre lavori allo schermo",
-  "pl": "• Gra sama proponuje teraz aktualizacje\n• Żywe tapety dla Raspberry Pi: rycerz na złotym polu i rycerz przy ognisku pod zamkiem\n• Własne obrazy i GIF-y jako tapeta\n• Muzyka łagodnie cichnie, gdy pracujesz przy ekranie komputera"
+  "en": "• Stickers and warnings on the parts now speak your language\n• Names under the pointer are translated everywhere: dies, transistors, chips\n• Better Ukrainian and more exact technical terms\n• Seven languages: Russian has left the game",
+  "uk": "• Наклейки й попередження на деталях тепер Вашою мовою\n• Назви під вказівником перекладено всюди: кристали, транзистори, мікросхеми\n• Краща українська й точніші технічні терміни\n• Сім мов: російську з гри прибрано",
+  "es": "• Las pegatinas y los avisos de las piezas hablan ahora tu idioma\n• Los nombres bajo el puntero están traducidos en todas partes: dies, transistores, chips\n• Términos técnicos más exactos\n• Siete idiomas: el ruso ya no está en el juego",
+  "fr": "• Les autocollants et avertissements des pièces parlent maintenant votre langue\n• Les noms sous le pointeur sont traduits partout : dies, transistors, puces\n• Des termes techniques plus exacts\n• Sept langues : le russe a quitté le jeu",
+  "de": "• Aufkleber und Warnhinweise auf den Teilen sprechen jetzt Ihre Sprache\n• Namen unter dem Mauszeiger sind überall übersetzt: Dies, Transistoren, Chips\n• Genauere Fachbegriffe\n• Sieben Sprachen: Russisch ist nicht mehr im Spiel",
+  "it": "• Gli adesivi e gli avvisi sui pezzi parlano ora la tua lingua\n• I nomi sotto il puntatore sono tradotti ovunque: die, transistor, chip\n• Termini tecnici più precisi\n• Sette lingue: il russo non è più nel gioco",
+  "pl": "• Naklejki i ostrzeżenia na częściach są teraz w twoim języku\n• Nazwy pod wskaźnikiem przetłumaczono wszędzie: die, tranzystory, układy\n• Dokładniejsze terminy techniczne\n• Siedem języków: rosyjski zniknął z gry"
  },
  "mac": {
-  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.0/GPU-Tycoon-0.8.0-Mac.zip",
-  "size": 138690042,
-  "sha256": "0a52fb8dce7635a055875e1ce4a89b14931d13097887271ec97473500040a32d"
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.1/GPU-Tycoon-0.8.1-Mac.zip",
+  "size": 137949651,
+  "sha256": "2573b9940aeaaebe582d9f5598ba5dc84cd322ef9e3c8b7ad06cdcfd14c90caa"
  },
  "windows": {
-  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.0/GPU-Tycoon-0.8.0-Windows.zip",
-  "size": 116208754,
-  "sha256": "45a6b3f74aac5228acec33577b4ee086eee2eb1038fb460a3909f74f82edcabf"
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.1/GPU-Tycoon-0.8.1-Windows.zip",
+  "size": 115478798,
+  "sha256": "3066403df25d71b7c64c53502ff089ad96e6bc27856223eb3b9b60770fbf5f83"
  }
 }
