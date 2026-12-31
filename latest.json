@@ -1,23 +1,23 @@
 {
- "version": "0.9.0",
+ "version": "0.9.1",
  "notes": {
-  "en": "• New section Phone: a Galaxy S25 Ultra as a computer. Connect it to a monitor and use its desktop\n• Take the phone apart by hand and build its board into a small case with fans\n• Moving wallpapers for its desktop",
-  "ru": "• Новый раздел «Телефон»: Galaxy S25 Ultra вместо компьютера. Подключите его к монитору и пользуйтесь рабочим столом\n• Разберите телефон руками и соберите его плату в маленький корпус с вентиляторами\n• Живые обои для его рабочего стола",
-  "uk": "• Новий розділ «Телефон»: Galaxy S25 Ultra замість комп'ютера. Під'єднайте його до монітора й користуйтеся робочим столом\n• Розберіть телефон руками та зберіть його плату в маленький корпус із вентиляторами\n• Живі шпалери для його робочого столу",
-  "es": "• Nueva sección Móvil: un Galaxy S25 Ultra como ordenador. Conéctalo a un monitor y usa su escritorio\n• Desmonta el móvil a mano y monta su placa en una caja pequeña con ventiladores\n• Fondos animados para su escritorio",
-  "fr": "• Nouvelle section Téléphone : un Galaxy S25 Ultra comme ordinateur. Branchez-le sur un écran et utilisez son bureau\n• Démontez le téléphone à la main et montez sa carte dans un petit boîtier ventilé\n• Des fonds d'écran animés pour son bureau",
-  "de": "• Neuer Bereich Handy: ein Galaxy S25 Ultra als Computer. An den Monitor anschließen und den Desktop benutzen\n• Das Handy von Hand zerlegen und seine Platine in ein kleines Gehäuse mit Lüftern bauen\n• Bewegte Hintergründe für den Desktop",
-  "it": "• Nuova sezione Telefono: un Galaxy S25 Ultra come computer. Collegalo a un monitor e usa il suo desktop\n• Smonta il telefono a mano e monta la sua scheda in un piccolo case con ventole\n• Sfondi animati per il suo desktop",
-  "pl": "• Nowy dział Telefon: Galaxy S25 Ultra jako komputer. Podłącz go do monitora i korzystaj z pulpitu\n• Rozbierz telefon ręcznie i zamontuj jego płytę w małej obudowie z wentylatorami\n• Ruchome tapety na jego pulpit"
+  "en": "• Welcome to Siliconia\n• New section Phone: a Galaxy S25 Ultra as a computer. Connect it to a monitor and use its desktop\n• Take the phone apart by hand and build its board into a small case with fans\n• Moving wallpapers for its desktop",
+  "ru": "• Добро пожаловать в Siliconia\n• Новый раздел «Телефон»: Galaxy S25 Ultra вместо компьютера. Подключите его к монитору и пользуйтесь рабочим столом\n• Разберите телефон руками и соберите его плату в маленький корпус с вентиляторами\n• Живые обои для его рабочего стола",
+  "uk": "• Ласкаво просимо до Siliconia\n• Новий розділ «Телефон»: Galaxy S25 Ultra замість комп'ютера. Під'єднайте його до монітора й користуйтеся робочим столом\n• Розберіть телефон руками та зберіть його плату в маленький корпус із вентиляторами\n• Живі шпалери для його робочого столу",
+  "es": "• Te damos la bienvenida a Siliconia\n• Nueva sección Móvil: un Galaxy S25 Ultra como ordenador. Conéctalo a un monitor y usa su escritorio\n• Desmonta el móvil a mano y monta su placa en una caja pequeña con ventiladores\n• Fondos animados para su escritorio",
+  "fr": "• Bienvenue dans Siliconia\n• Nouvelle section Téléphone : un Galaxy S25 Ultra comme ordinateur. Branchez-le sur un écran et utilisez son bureau\n• Démontez le téléphone à la main et montez sa carte dans un petit boîtier ventilé\n• Des fonds d'écran animés pour son bureau",
+  "de": "• Willkommen bei Siliconia\n• Neuer Bereich Handy: ein Galaxy S25 Ultra als Computer. An den Monitor anschließen und den Desktop benutzen\n• Das Handy von Hand zerlegen und seine Platine in ein kleines Gehäuse mit Lüftern bauen\n• Bewegte Hintergründe für den Desktop",
+  "it": "• Ti diamo il benvenuto in Siliconia\n• Nuova sezione Telefono: un Galaxy S25 Ultra come computer. Collegalo a un monitor e usa il suo desktop\n• Smonta il telefono a mano e monta la sua scheda in un piccolo case con ventole\n• Sfondi animati per il suo desktop",
+  "pl": "• Witamy w Siliconia\n• Nowy dział Telefon: Galaxy S25 Ultra jako komputer. Podłącz go do monitora i korzystaj z pulpitu\n• Rozbierz telefon ręcznie i zamontuj jego płytę w małej obudowie z wentylatorami\n• Ruchome tapety na jego pulpit"
  },
  "mac": {
-  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.9.0/GPU-Tycoon-0.9.0-Mac.zip",
-  "size": 188544052,
-  "sha256": "bf9da083597a6a6a6a2817ef4d96c9179cfadfdb494c3a53c13d70f57d88e2ee"
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.9.1/Siliconia-0.9.1-Mac.zip",
+  "size": 188544126,
+  "sha256": "c3bb79a61655e265bdaec5e85f220bf9295fa7ed3a34daadf1cda4e806921747"
  },
  "windows": {
-  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.9.0/GPU-Tycoon-0.9.0-Windows.zip",
-  "size": 166066382,
-  "sha256": "667a74edd5e51301ec05682a1498670838acdc553cb7984fdaa564d40ee136c9"
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.9.1/Siliconia-0.9.1-Windows.zip",
+  "size": 166066062,
+  "sha256": "fe681435fea362d07695d5c470d2ccbda6e35604c04f641e5b52ce54b41a4b28"
  }
 }

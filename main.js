@@ -1,4 +1,4 @@
-/* GPU Tycoon, the page for friends.
+/* Siliconia, the page for friends.
    1. small things on the page: which computer, the film, the power button, the start-up race
    2. the circuit board behind everything: WebGL, drawn from scratch, no library */
 (() => {
