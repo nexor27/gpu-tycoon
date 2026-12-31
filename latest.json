@@ -1,23 +1,23 @@
 {
- "version": "0.8.2",
+ "version": "0.9.0",
  "notes": {
-  "en": "• Russian is back, and this time complete\n• Stickers, warnings and names of parts speak the language you choose, in all eight languages",
-  "ru": "• Русский вернулся, и теперь он полный\n• Наклейки, предупреждения и названия деталей говорят на выбранном языке, и так на всех восьми",
-  "uk": "• Російська повернулася, тепер повністю\n• Наклейки, попередження й назви деталей говорять вибраною мовою, і так усіма вісьмома",
-  "es": "• El ruso ha vuelto, y esta vez completo\n• Pegatinas, avisos y nombres de las piezas hablan el idioma elegido, en los ocho idiomas",
-  "fr": "• Le russe est de retour, complet cette fois\n• Autocollants, avertissements et noms des pièces parlent la langue choisie, dans les huit langues",
-  "de": "• Russisch ist zurück, diesmal vollständig\n• Aufkleber, Warnhinweise und Namen der Teile sprechen die gewählte Sprache, in allen acht Sprachen",
-  "it": "• Il russo è tornato, questa volta completo\n• Adesivi, avvisi e nomi dei pezzi parlano la lingua scelta, in tutte e otto le lingue",
-  "pl": "• Rosyjski wrócił, tym razem w całości\n• Naklejki, ostrzeżenia i nazwy części są w wybranym języku, we wszystkich ośmiu językach"
+  "en": "• New section Phone: a Galaxy S25 Ultra as a computer. Connect it to a monitor and use its desktop\n• Take the phone apart by hand and build its board into a small case with fans\n• Moving wallpapers for its desktop",
+  "ru": "• Новый раздел «Телефон»: Galaxy S25 Ultra вместо компьютера. Подключите его к монитору и пользуйтесь рабочим столом\n• Разберите телефон руками и соберите его плату в маленький корпус с вентиляторами\n• Живые обои для его рабочего стола",
+  "uk": "• Новий розділ «Телефон»: Galaxy S25 Ultra замість комп'ютера. Під'єднайте його до монітора й користуйтеся робочим столом\n• Розберіть телефон руками та зберіть його плату в маленький корпус із вентиляторами\n• Живі шпалери для його робочого столу",
+  "es": "• Nueva sección Móvil: un Galaxy S25 Ultra como ordenador. Conéctalo a un monitor y usa su escritorio\n• Desmonta el móvil a mano y monta su placa en una caja pequeña con ventiladores\n• Fondos animados para su escritorio",
+  "fr": "• Nouvelle section Téléphone : un Galaxy S25 Ultra comme ordinateur. Branchez-le sur un écran et utilisez son bureau\n• Démontez le téléphone à la main et montez sa carte dans un petit boîtier ventilé\n• Des fonds d'écran animés pour son bureau",
+  "de": "• Neuer Bereich Handy: ein Galaxy S25 Ultra als Computer. An den Monitor anschließen und den Desktop benutzen\n• Das Handy von Hand zerlegen und seine Platine in ein kleines Gehäuse mit Lüftern bauen\n• Bewegte Hintergründe für den Desktop",
+  "it": "• Nuova sezione Telefono: un Galaxy S25 Ultra come computer. Collegalo a un monitor e usa il suo desktop\n• Smonta il telefono a mano e monta la sua scheda in un piccolo case con ventole\n• Sfondi animati per il suo desktop",
+  "pl": "• Nowy dział Telefon: Galaxy S25 Ultra jako komputer. Podłącz go do monitora i korzystaj z pulpitu\n• Rozbierz telefon ręcznie i zamontuj jego płytę w małej obudowie z wentylatorami\n• Ruchome tapety na jego pulpit"
  },
  "mac": {
-  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.2/GPU-Tycoon-0.8.2-Mac.zip",
-  "size": 138408863,
-  "sha256": "dc00ae512291b4fc563601f0e32e9ea769b8711e88936511ea1149c2dde8173e"
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.9.0/GPU-Tycoon-0.9.0-Mac.zip",
+  "size": 188544052,
+  "sha256": "bf9da083597a6a6a6a2817ef4d96c9179cfadfdb494c3a53c13d70f57d88e2ee"
  },
  "windows": {
-  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.8.2/GPU-Tycoon-0.8.2-Windows.zip",
-  "size": 115933904,
-  "sha256": "efa94e117440ea806925e0c87797cc032fa1e760a565c0139680b8e270d3756f"
+  "url": "https://github.com/nexor27/gpu-tycoon/releases/download/v0.9.0/GPU-Tycoon-0.9.0-Windows.zip",
+  "size": 166066382,
+  "sha256": "667a74edd5e51301ec05682a1498670838acdc553cb7984fdaa564d40ee136c9"
  }
 }
